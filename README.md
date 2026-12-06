@@ -25,7 +25,7 @@ assets/
   img/personal/             Personal photos
   docs/                     Papers, posters, slides (PDF)
 context/                    Source material for writing (CV, SOPs, notes)
-                            — not published, not linked from any page
+                            — local only: gitignored, so never pushed or published
 ```
 
 ## How the pages fit together
