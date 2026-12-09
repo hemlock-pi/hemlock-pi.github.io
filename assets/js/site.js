@@ -13,6 +13,7 @@
     var LINKS = {
         scholar: "https://scholar.google.com/citations?user=sRitvmkAAAAJ&hl=en",
         linkedin: "https://www.linkedin.com/in/sophia-yixinyun-pi/",
+        x: "https://x.com/hemlock_pi",
         instagram: "https://www.instagram.com/literally.just.lines",
         blog: "https://metotheipi.wordpress.com"
     };
@@ -41,6 +42,10 @@
         '<svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">' +
         '<path d="M12 24a7 7 0 1 1 0-14 7 7 0 0 1 0 14z"/>' +
         '<path d="M12 0 0 9.5l4.838 3.94A8 8 0 0 1 12 9a8 8 0 0 1 7.162 4.44L24 9.5 12 0z"/></svg>';
+
+    var X_SVG =
+        '<svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">' +
+        '<path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>';
 
     function icon(name, size) {
         return (
@@ -92,6 +97,8 @@
             'aria-label="Google Scholar">' + SCHOLAR_SVG + "</a>" +
             '<a href="' + LINKS.linkedin + '" target="_blank" rel="noopener noreferrer" ' +
             'aria-label="LinkedIn">' + icon("linkedin", 20) + "</a>" +
+            '<a href="' + LINKS.x + '" target="_blank" rel="noopener noreferrer" ' +
+            'aria-label="X (Twitter)">' + X_SVG + "</a>" +
             '<a href="' + LINKS.instagram + '" target="_blank" rel="noopener noreferrer" ' +
             'aria-label="Instagram">' + icon("instagram", 20) + "</a>" +
             '<a href="' + LINKS.blog + '" target="_blank" rel="noopener noreferrer" ' +

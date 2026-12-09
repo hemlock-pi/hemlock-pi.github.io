@@ -8,7 +8,7 @@ file in a browser and it works.
 
 ```
 index.html                  Homepage: about, news, selected projects
-<slug>-project.html         One page per project (10 of them)
+<slug>-project.html         One page per project (11 of them)
 rips-experience.html        Non-technical write-up of the RIPS summer
 blog.html                   Links out to metotheipi.wordpress.com
 art.html                    Instagram embeds from @literally.just.lines
