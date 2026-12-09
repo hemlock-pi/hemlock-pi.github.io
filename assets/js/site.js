@@ -11,7 +11,7 @@
     var EMAIL = "sophiapi@engineering.upenn.edu";
 
     var LINKS = {
-        scholar: "https://scholar.google.com/citations?user=sRitvmkAAAAJ&hl=en",
+        scholar: "https://scholar.google.com/citations?hl=en&user=_Vot6GgAAAAJ",
         linkedin: "https://www.linkedin.com/in/sophia-yixinyun-pi/",
         x: "https://x.com/hemlock_pi",
         instagram: "https://www.instagram.com/literally.just.lines",
